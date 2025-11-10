@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Controle de Estoque para Restaurante",
+  "description": "Um aplicativo web para gerenciar o estoque de insumos de um restaurante, organizados por categorias. Permite adicionar, editar, visualizar e excluir itens.",
+  "requestFramePermissions": []
+}
